@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet icon" href="Images/1Logo-PUR.jpg" type="image/jpeg">
+    <title>PUR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="alert">
+            <div class="container">
+                <p class="alert-text">Welcome try this Product to more Caffeine!!</p>
+            </div>
+        </div>
+
+        <div class="header-top" data-header> 
+            <div class="container">
+                <button class="nav-open-btn" aria-label="Open Order" data-nav-toggler>
+                    <span class="line line-1"></span>
+                    <span class="line line-2"></span>
+                    <span class="line line-3"></span>
+                </button>
+                <div class="input-wrapper">
+                    <input type="search" class="search-field" name="search" placeholder="search product">
+                    <button class="search-submit" aria-label="true">
+                        <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+                    </button>
+                </div>
+
+                <a href="#" class="logo">
+                    <img src="Images/1Logo-PUR.jpg" alt="PUR" width="250" height="250">
+                </a>
+                <div class="header-action">
+                    <button class="header-action-btn" aria-label="User">
+                        <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+                    </button>
+
+                    <button class="header-action-btn" aria-label="favorite Item">
+                        <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+
+                        <span class="btn-badge">0</span>
+                    </button>
+                    <button class="header-action-btn" aria-label="cart item">
+                        <data value="" class="btn-text" value="">0.00 Bath</data>
+
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+
+                        <span class="btn-badge">0</span>
+                    </button>
+
+                </div>
+
+                <nav class="navbar">
+                    <ul class="navbar-list">
+                        <li>
+                            <a href="#" class="navbar-link has-after">Home</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link has-after">Collection</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link has-after">Shop</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link has-after">Offer</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link has-after">Contract</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar">
+        <div class="mobile-navbar" data-navbar>
+
+            <div class="wrapper">
+                <a href="#" class="logo">
+                    <img src="Images/1Logo-PUR.jpg" alt="PUR" width="100" height="auto">
+                </a>
+                
+                <button class="nav-close-btn" aria-label="close-menu" data-nav-toggler>
+                    <ion-icon name="close-outline" ></ion-icon>
+                </button>
+            </div>
+
+            <ul class="navbar-list">
+                <li>
+                            <a href="#" class="navbar-link" data-nav-link>Home</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link" data-nav-link>Collection</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link" data-nav-link>Shop</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link" data-nav-link>Offer</a>
+                        </li>
+                        <li>
+                            <a href="#" class="navbar-link" data-nav-link>Contract</a>
+                        </li>
+            </ul>
+        </div>
+        <div class="overlay" data-nav-toggler data-nav-overlay></div>
+    </div>
+
+    <main>
+
+        <article>
+            <section class="section hero" id="home" aria-label="hero" data-section>
+                <div class="container">
+                    <ul class="has-scrollbar">
+                        <li class="scrollbar-item">
+                            <div class="hero-card has-bg-image" style="background-image: url(Images/yellow-rabel.jpg);">
+                                <div class="card-content">
+                                    <h1 class="h1 hero-title">
+                                        Welcome to Tea Relax<br>By PUR
+                                    </h1>
+
+                                    <p class="hero-text">
+                                        This type of Tea is clean and Fresh<br> Perfect for drinking in the morning to wake you up.
+                                    </p>
+
+                                    <p class="price">Starting at 99.- Bath</p>
+
+                                    <a href="#" class="btn btn-primary">Shop Now</a>
+
+                                </div>
+                            </div>
+                        </li>  
+                        <li class="scrollbar-item">
+                            <div class="hero-card has-bg-image" style="background-image: url(Images/Classic.avif);">
+                                <div class="card-content">
+                                    <h1 class="h1 hero-title">
+                                        Welcome to Coffee strong caffeine <br>By PUR
+                                    </h1>
+
+                                    <p class="hero-text">
+                                        This type of Coffee is clean and high in caffeine <br> Perfect for drinking in the morning to wake you up.
+                                    </p>
+
+                                    <p class="price">Starting at 199.- Bath</p>
+
+                                    <a href="#" class="btn btn-primary">Shop Now</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li class="scrollbar-item">
+                            <div class="hero-card has-bg-image" style="background-image: url(Images/Matcha.jpg);">
+                                <div class="card-content">
+                                    <h1 class="h1 hero-title">
+                                        Welcome to Matcha Great Experience <br>By PUR
+                                    </h1>
+
+                                    <p class="hero-text">
+                                        This type of Tea is clean and Delicious <br> Perfect for drinking in the Relax time.
+                                    </p>
+
+                                    <p class="price">Starting at 299.- Bath</p>
+
+                                    <a href="#" class="btn btn-primary">Shop Now</a>
+
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section collection" id="collection" aria-label="collection" data-section>
+
+                <div class="container">
+                    <ul class="collection-list">
+                        <li>
+                        <div class="collection-card has-before hover:shine">
+                            <div class="full-page">
+                                <h2 class="h2 card-title">Summer Collection</h2>
+
+                                <p class="card-text">Starting at 199.- Bath</p>
+                                
+                                <a href="#" class="btn-link">
+                                    <span class="span">Shop Now</span>
+                                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                                <div class="has-bg-image" style="background-image: url(Images/coffee.jpg);"></div>
+                            </div>
+                            
+                        </div>
+                        </li>
+
+                        <li>
+                        <div class="collection-card has-before hover:shine">
+                            <div class="full-page">
+                                <h2 class="h2 card-title">What is New?</h2>
+
+                                <p class="card-text">Starting at 299.- Bath</p>
+                                
+                                <a href="#" class="btn-link">
+                                    <div class="span">Get it now</div>
+                                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                                </a>
+                                <div class="has-bg-image" style="background-image: url(Images/Matcha.jpg);"></div>
+                            </div>
+                            
+                        </div>
+                        </li>
+
+                        <li>
+                        <div class="collection-card has-before hover:shine">
+                            <div class="full-page">
+                                <h2 class="h2 card-title">But 1 get 1</h2>
+
+                                <p class="card-text">Starting at 399.- Bath</p>
+                                
+                                <a href="#" class="btn-link">
+                                    <div class="span">Discover Now</div>
+                                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                                </a>
+                                <div class="has-bg-image" style="background-image: url(Images/PremiumGreen.webp);"></div>
+                            </div>
+                            
+                        </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section shop" id="shop" aria-label="shop" data-section>
+                <div class="container">
+                    <div class="title-wrapper">
+                        <h2 class="h2 section-title">Our best Seller</h2>
+                        <a href="#" class="btn-link">
+                            <span class="span">Shop All Products</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </a>
+                    </div>
+
+                    <ul class="has-scrollbar">
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/White-Monster.jpg" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">299.- Bath</del><br>
+                                        <span class="span">239.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">White Monster</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">104K reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/Green-Monster.png" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">319.- Bath</del><br>
+                                        <span class="span">255.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Green Monster</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">250K reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/monster-ultra-peachy-keen.png" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">359.- Bath</del><br>
+                                        <span class="span">287.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Monster Ultra Peachy Keen</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">98K reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/Red-bull.webp" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">50.- Bath</del><br>
+                                        <span class="span">40.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Red Bull Original</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">1.1M reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/Red-bull-zerocal.jpg" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">49.- Bath</del><br>
+                                        <span class="span">39.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Red Bull Zero Calories</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">10K reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+                                <div class="card-banner img-holder" style="--width: 540; --height: 540;">
+                                    <img src="Images/M150.webp" class="img-cover" width="540" height="540" loading="lazy">
+
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to wishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="Compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="card-content">
+                                    <div class="price">
+                                        <del class="del">30.- Bath</del><br>
+                                        <span class="span">24.- Bath</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">M 150</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+                                        <div class="rating-wrapper" aria-label="5 Star Rating">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </div>
+                                        <p class="rating-text">266K reviews</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+        </article>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="script.js" defer></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</html>
